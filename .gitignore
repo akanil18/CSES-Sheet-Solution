@@ -1,0 +1,18 @@
+# Ignore compiled executables (files with no extension)
+*
+!*/
+!*.*
+
+# Keep known files without extensions
+!run
+!Makefile
+!LICENSE
+!.gitignore
+
+# Common build/IDE files to ignore
+.DS_Store
+.vscode/
+.idea/
+*.o
+*.out
+*.exe
